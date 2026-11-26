@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CarePoint Clinic — Healthcare Landing Page Template</title>
+  <meta name="description" content="A clean, modern healthcare clinic landing page template built with pure HTML5 and CSS3. No JavaScript, no dependencies.">
+  <meta name="theme-color" content="#0e8f86">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%230e8f86'/%3E%3Cpath d='M13 8h6v5h5v6h-5v5h-6v-5H8v-6h5z' fill='%23fff'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============ TOP BAR ============ -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <p>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+        Sat – Thu: 8:00 AM – 10:00 PM
+      </p>
+      <p>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2"/></svg>
+        Emergency: <a href="tel:+201000000000">+20 100 000 0000</a>
+      </p>
+    </div>
+  </div>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="logo">
+        <svg viewBox="0 0 32 32" width="36" height="36" aria-hidden="true"><rect width="32" height="32" rx="9" fill="currentColor"/><path d="M13 8h6v5h5v6h-5v5h-6v-5H8v-6h5z" fill="#fff"/></svg>
+        Care<span>Point</span>
+      </a>
+
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-hidden="true">
+      <label for="nav-toggle" class="nav-burger" aria-label="Toggle menu"><span></span></label>
+
+      <nav class="main-nav" aria-label="Main">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#appointment">Appointments</a></li>
+          <li><a href="#departments">Departments</a></li>
+          <li><a href="#doctors">Doctors</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <a href="#book" class="btn btn-primary btn-sm">Book now</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============ HERO ============ -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <span class="pill"><span class="pulse"></span> Accepting new patients</span>
+          <h1>Compassionate care for <span class="hl">every stage</span> of life.</h1>
+          <p class="lead">Board-certified doctors, modern diagnostics and a warm, family-friendly environment — all under one roof.</p>
+          <div class="hero-actions">
+            <a href="#book" class="btn btn-primary">Book an appointment</a>
+            <a href="#departments" class="btn btn-outline">Our departments</a>
+          </div>
+          <ul class="trust">
+            <li><strong>30+</strong> Specialists</li>
+            <li><strong>12k</strong> Happy patients</li>
+            <li><strong>4.9★</strong> Average rating</li>
+          </ul>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <div class="blob"></div>
+          <div class="hero-figure">
+            <svg viewBox="0 0 200 200">
+              <circle cx="100" cy="70" r="34" fill="#f5d0b5"/>
+              <path d="M66 62c0-24 15-36 34-36s34 12 34 36c-6-10-18-14-34-14s-28 4-34 14z" fill="#3a2a22"/>
+              <path d="M40 200c0-44 26-74 60-74s60 30 60 74z" fill="#fff"/>
+              <path d="M85 128l15 22 15-22" fill="#cfeeea"/>
+              <path d="M76 132c-4 18 0 34 10 42" stroke="#0e8f86" stroke-width="4" fill="none" stroke-linecap="round"/>
+              <circle cx="88" cy="176" r="7" fill="#0e8f86"/>
+            </svg>
+          </div>
+          <div class="float-card fc-1">
+            <span class="fc-icon">✓</span>
+            <div><strong>Same-day visits</strong><small>Walk-ins welcome</small></div>
+          </div>
+          <div class="float-card fc-2">
+            <span class="fc-icon fc-heart">♥</span>
+            <div><strong>24/7 Emergency</strong><small>Always here for you</small></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ APPOINTMENT INFO ============ -->
+    <section id="appointment" class="section appointment">
+      <div class="container">
+        <div class="info-strip">
+          <article class="info-box">
+            <div class="ib-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+            <h3>Opening hours</h3>
+            <dl class="hours">
+              <div><dt>Saturday – Wednesday</dt><dd>8:00 – 22:00</dd></div>
+              <div><dt>Thursday</dt><dd>8:00 – 18:00</dd></div>
+              <div><dt>Friday</dt><dd>Emergency only</dd></div>
+            </dl>
+          </article>
+          <article class="info-box info-box-accent">
+            <div class="ib-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2"/></svg></div>
+            <h3>Emergency cases</h3>
+            <p>Our emergency unit is open around the clock. Call us anytime for urgent medical help.</p>
+            <a href="tel:+201000000000" class="big-phone">+20 100 000 0000</a>
+          </article>
+          <article class="info-box">
+            <div class="ib-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/></svg></div>
+            <h3>Book in 3 easy steps</h3>
+            <ol class="steps">
+              <li>Choose your department</li>
+              <li>Pick a doctor &amp; time</li>
+              <li>Receive SMS confirmation</li>
+            </ol>
+          </article>
+        </div>
+
+        <div id="book" class="booking">
+          <div class="booking-text">
+            <p class="section-tag">Appointment</p>
+            <h2>Request a visit</h2>
+            <p>Fill in the form and our reception team will call you to confirm your appointment within 30 minutes during working hours.</p>
+            <ul class="perks">
+              <li>No waiting in long queues</li>
+              <li>Insurance accepted from major providers</li>
+              <li>Free follow-up within 7 days</li>
+            </ul>
+          </div>
+          <!-- Replace action="#" with your form endpoint (Formspree, Netlify Forms, your backend…) -->
+          <form class="booking-form" action="#" method="post">
+            <div class="field">
+              <label for="b-name">Full name</label>
+              <input id="b-name" name="name" type="text" autocomplete="name" placeholder="John Doe" required>
+            </div>
+            <div class="field">
+              <label for="b-phone">Phone</label>
+              <input id="b-phone" name="phone" type="tel" autocomplete="tel" placeholder="+20 1xx xxx xxxx" required>
+            </div>
+            <div class="field">
+              <label for="b-dept">Department</label>
+              <select id="b-dept" name="department" required>
+                <option value="" disabled selected>Select department</option>
+                <option>Cardiology</option>
+                <option>Pediatrics</option>
+                <option>Dentistry</option>
+                <option>Neurology</option>
+                <option>Orthopedics</option>
+                <option>Dermatology</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="b-date">Preferred date</label>
+              <input id="b-date" name="date" type="date" required>
+            </div>
+            <div class="field field-full">
+              <label for="b-notes">Notes (optional)</label>
+              <textarea id="b-notes" name="notes" rows="3" placeholder="Briefly describe your symptoms"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary field-full">Request appointment</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ DEPARTMENTS ============ -->
+    <section id="departments" class="section departments">
+      <div class="container">
+        <header class="section-head">
+          <p class="section-tag">Departments</p>
+          <h2>Specialized care, all in one place</h2>
+          <p>From routine check-ups to advanced treatments, our departments are equipped with the latest technology.</p>
+        </header>
+        <div class="dept-grid">
+          <article class="dept">
+            <div class="dept-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-8-5.2-8-11a4.5 4.5 0 018-2.8A4.5 4.5 0 0120 10c0 5.8-8 11-8 11z"/><path d="M4 12h4l2-3 3 6 2-3h5"/></svg></div>
+            <h3>Cardiology</h3>
+            <p>ECG, echocardiography and complete heart health programs.</p>
+            <a href="#book" class="dept-link">Book visit <span aria-hidden="true">→</span></a>
+          </article>
+          <article class="dept">
+            <div class="dept-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M6 21v-1a6 6 0 0112 0v1M10 8h.01M14 8h.01"/></svg></div>
+            <h3>Pediatrics</h3>
+            <p>Gentle care, vaccinations and growth monitoring for children.</p>
+            <a href="#book" class="dept-link">Book visit <span aria-hidden="true">→</span></a>
+          </article>
+          <article class="dept">
+            <div class="dept-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3c-2.5 0-4 2-4 4.5 0 3 1.5 4.5 2 8 .4 3 1 5.5 2.5 5.5s1.8-3 2.5-5c.4-1 1.6-1 2 0 .7 2 1 5 2.5 5s2.1-2.5 2.5-5.5c.5-3.5 2-5 2-8C21 5 19.5 3 17 3c-2 0-3 1-5 1S9 3 7 3z"/></svg></div>
+            <h3>Dentistry</h3>
+            <p>Cleaning, whitening, implants and cosmetic dental care.</p>
+            <a href="#book" class="dept-link">Book visit <span aria-hidden="true">→</span></a>
+          </article>
+          <article class="dept">
+            <div class="dept-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4a3 3 0 00-3 3 3 3 0 00-2 5 3 3 0 002 5 3 3 0 006 0V4a3 3 0 00-3 0zM15 4a3 3 0 013 3 3 3 0 012 5 3 3 0 01-2 5 3 3 0 01-6 0"/></svg></div>
+            <h3>Neurology</h3>
+            <p>Diagnosis and treatment of brain, spine and nerve disorders.</p>
+            <a href="#book" class="dept-link">Book visit <span aria-hidden="true">→</span></a>
+          </article>
+          <article class="dept">
+            <div class="dept-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3a2.5 2.5 0 00-2 4l10 10a2.5 2.5 0 104 2 2.5 2.5 0 10-2-4L8 5a2.5 2.5 0 00-4-2 2.5 2.5 0 104 0z"/></svg></div>
+            <h3>Orthopedics</h3>
+            <p>Joint, bone and sports-injury care with physiotherapy.</p>
+            <a href="#book" class="dept-link">Book visit <span aria-hidden="true">→</span></a>
+          </article>
+          <article class="dept">
+            <div class="dept-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.8 4.2L18 9l-4.2 1.8L12 15l-1.8-4.2L6 9l4.2-1.8zM18 15l.9 2.1L21 18l-2.1.9L18 21l-.9-2.1L15 18l2.1-.9z"/></svg></div>
+            <h3>Dermatology</h3>
+            <p>Skin, hair and nail treatments plus aesthetic procedures.</p>
+            <a href="#book" class="dept-link">Book visit <span aria-hidden="true">→</span></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ DOCTORS ============ -->
+    <section id="doctors" class="section doctors">
+      <div class="container">
+        <header class="section-head">
+          <p class="section-tag">Our team</p>
+          <h2>Meet our specialists</h2>
+          <p>Experienced, caring physicians dedicated to your wellbeing.</p>
+        </header>
+        <div class="doc-grid">
+          <article class="doc">
+            <div class="doc-photo" style="--c1:#b9ece6; --c2:#7fd6cc;">
+              <span class="avatar">SA</span>
+              <span class="badge">15 yrs</span>
+            </div>
+            <div class="doc-body">
+              <h3>Dr. Sarah Ahmed</h3>
+              <p class="role">Cardiologist</p>
+              <p class="rating" aria-label="Rated 4.9 out of 5">★★★★★ <span>4.9</span></p>
+              <a href="#book" class="btn btn-soft btn-block">Book appointment</a>
+            </div>
+          </article>
+          <article class="doc">
+            <div class="doc-photo" style="--c1:#cfe2ff; --c2:#93b9f5;">
+              <span class="avatar">OK</span>
+              <span class="badge">12 yrs</span>
+            </div>
+            <div class="doc-body">
+              <h3>Dr. Omar Khaled</h3>
+              <p class="role">Pediatrician</p>
+              <p class="rating" aria-label="Rated 4.8 out of 5">★★★★★ <span>4.8</span></p>
+              <a href="#book" class="btn btn-soft btn-block">Book appointment</a>
+            </div>
+          </article>
+          <article class="doc">
+            <div class="doc-photo" style="--c1:#ffe0cc; --c2:#ffb88a;">
+              <span class="avatar">LH</span>
+              <span class="badge">10 yrs</span>
+            </div>
+            <div class="doc-body">
+              <h3>Dr. Layla Hassan</h3>
+              <p class="role">Dermatologist</p>
+              <p class="rating" aria-label="Rated 5 out of 5">★★★★★ <span>5.0</span></p>
+              <a href="#book" class="btn btn-soft btn-block">Book appointment</a>
+            </div>
+          </article>
+          <article class="doc">
+            <div class="doc-photo" style="--c1:#e6dcff; --c2:#b8a2f5;">
+              <span class="avatar">YM</span>
+              <span class="badge">18 yrs</span>
+            </div>
+            <div class="doc-body">
+              <h3>Dr. Youssef Mansour</h3>
+              <p class="role">Orthopedic Surgeon</p>
+              <p class="rating" aria-label="Rated 4.9 out of 5">★★★★★ <span>4.9</span></p>
+              <a href="#book" class="btn btn-soft btn-block">Book appointment</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TESTIMONIAL ============ -->
+    <section class="testimonial">
+      <div class="container">
+        <blockquote>
+          <p>“The staff were incredibly kind and the doctor took the time to explain everything. Booking was quick and I didn't wait at all. Highly recommended!”</p>
+          <footer>— Mona R., patient since 2021</footer>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section id="contact" class="section contact">
+      <div class="container contact-grid">
+        <div class="contact-card">
+          <h3>Visit us</h3>
+          <p>123 Nile Corniche, Garden City<br>Cairo, Egypt</p>
+        </div>
+        <div class="contact-card">
+          <h3>Call us</h3>
+          <p><a href="tel:+20220000000">+20 2 2000 0000</a><br><a href="tel:+201000000000">+20 100 000 0000</a></p>
+        </div>
+        <div class="contact-card">
+          <h3>Email us</h3>
+          <p><a href="mailto:hello@example.com">hello@example.com</a><br><a href="mailto:appointments@example.com">appointments@example.com</a></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a href="#home" class="logo logo-light">
+        <svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><rect width="32" height="32" rx="9" fill="currentColor"/><path d="M13 8h6v5h5v6h-5v5h-6v-5H8v-6h5z" fill="#0b2b33"/></svg>
+        Care<span>Point</span>
+      </a>
+      <p>&copy; 2026 CarePoint Clinic. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
