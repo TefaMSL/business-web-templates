@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nova Holdings — Corporate Template</title>
+  <meta name="description" content="A clean, modern, bilingual (Arabic / English) corporate website template built with pure HTML5 and CSS3.">
+  <meta name="theme-color" content="#0b3d6e">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230b3d6e'/%3E%3Cpath d='M9 23V9l14 14V9' stroke='%23f5a524' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">
+    <span lang="en">Skip to content</span><span lang="ar">انتقل إلى المحتوى</span>
+  </a>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="logo" aria-label="Nova Holdings">
+        <svg viewBox="0 0 32 32" width="34" height="34" aria-hidden="true"><rect width="32" height="32" rx="8" fill="currentColor"/><path d="M9 23V9l14 14V9" stroke="#f5a524" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span lang="en">Nova<strong>Holdings</strong></span>
+        <span lang="ar">نوفا <strong>القابضة</strong></span>
+      </a>
+
+      <!-- CSS-only mobile menu toggle -->
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-hidden="true">
+      <label for="nav-toggle" class="nav-burger" aria-label="Menu"><span></span></label>
+
+      <nav class="main-nav" aria-label="Main">
+        <ul>
+          <li><a href="#home"><span lang="en">Home</span><span lang="ar">الرئيسية</span></a></li>
+          <li><a href="#about"><span lang="en">About</span><span lang="ar">من نحن</span></a></li>
+          <li><a href="#services"><span lang="en">Services</span><span lang="ar">خدماتنا</span></a></li>
+          <li><a href="#portfolio"><span lang="en">Portfolio</span><span lang="ar">أعمالنا</span></a></li>
+          <li><a href="#contact"><span lang="en">Contact</span><span lang="ar">تواصل معنا</span></a></li>
+        </ul>
+        <button type="button" class="lang-switch" data-lang-toggle aria-label="Switch language / تغيير اللغة">
+          <span lang="en">العربية</span><span lang="ar">English</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============ HERO ============ -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <p class="eyebrow">
+            <span lang="en">Trusted by 250+ businesses across the region</span>
+            <span lang="ar">موثوق من أكثر من 250 شركة في المنطقة</span>
+          </p>
+          <h1>
+            <span lang="en">Building the future of <em>business</em>, together.</span>
+            <span lang="ar">نبني مستقبل <em>الأعمال</em> معاً.</span>
+          </h1>
+          <p class="lead">
+            <span lang="en">We deliver strategy, technology and operational excellence that help ambitious companies grow faster and smarter.</span>
+            <span lang="ar">نقدم الاستراتيجية والتقنية والتميز التشغيلي لمساعدة الشركات الطموحة على النمو بشكل أسرع وأذكى.</span>
+          </p>
+          <div class="hero-actions">
+            <a href="#contact" class="btn btn-accent"><span lang="en">Get a free consultation</span><span lang="ar">احصل على استشارة مجانية</span></a>
+            <a href="#services" class="btn btn-ghost"><span lang="en">Explore services</span><span lang="ar">استكشف خدماتنا</span></a>
+          </div>
+          <ul class="stats">
+            <li><strong>15+</strong><span lang="en">Years of experience</span><span lang="ar">سنة من الخبرة</span></li>
+            <li><strong>480</strong><span lang="en">Projects delivered</span><span lang="ar">مشروع منجز</span></li>
+            <li><strong>98%</strong><span lang="en">Client satisfaction</span><span lang="ar">رضا العملاء</span></li>
+          </ul>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <div class="hero-card hero-card-main">
+            <div class="bars"><i style="--h:40%"></i><i style="--h:65%"></i><i style="--h:50%"></i><i style="--h:80%"></i><i style="--h:70%"></i><i style="--h:95%"></i></div>
+            <p><span lang="en">Annual growth</span><span lang="ar">النمو السنوي</span> <b>+42%</b></p>
+          </div>
+          <div class="hero-card hero-card-float">
+            <span class="dot"></span>
+            <span lang="en">New partnership signed</span><span lang="ar">تم توقيع شراكة جديدة</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section id="about" class="section about">
+      <div class="container about-grid">
+        <div class="about-media" aria-hidden="true">
+          <div class="about-badge"><strong>15</strong><span lang="en">years of<br>excellence</span><span lang="ar">عاماً من<br>التميز</span></div>
+        </div>
+        <div>
+          <p class="section-tag"><span lang="en">About us</span><span lang="ar">من نحن</span></p>
+          <h2><span lang="en">A partner you can rely on</span><span lang="ar">شريك يمكنك الاعتماد عليه</span></h2>
+          <p>
+            <span lang="en">Founded in 2010, Nova Holdings brings together consultants, engineers and designers who share one goal: turning complex challenges into measurable results for our clients.</span>
+            <span lang="ar">تأسست نوفا القابضة عام 2010، وتجمع نخبة من المستشارين والمهندسين والمصممين الذين يجمعهم هدف واحد: تحويل التحديات المعقدة إلى نتائج ملموسة لعملائنا.</span>
+          </p>
+          <ul class="checklist">
+            <li><span lang="en">Certified, experienced professionals</span><span lang="ar">فريق محترف ومعتمد وذو خبرة</span></li>
+            <li><span lang="en">Transparent pricing and clear timelines</span><span lang="ar">أسعار شفافة وجداول زمنية واضحة</span></li>
+            <li><span lang="en">Dedicated support after delivery</span><span lang="ar">دعم مخصص بعد التسليم</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SERVICES ============ -->
+    <section id="services" class="section services">
+      <div class="container">
+        <header class="section-head">
+          <p class="section-tag"><span lang="en">What we do</span><span lang="ar">ماذا نقدم</span></p>
+          <h2><span lang="en">Our services</span><span lang="ar">خدماتنا</span></h2>
+          <p><span lang="en">End-to-end solutions tailored to your industry and goals.</span><span lang="ar">حلول متكاملة مصممة خصيصاً لقطاعك وأهدافك.</span></p>
+        </header>
+        <div class="cards">
+          <article class="card">
+            <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3v18h18M7 15l4-4 3 3 5-6"/></svg></div>
+            <h3><span lang="en">Business Consulting</span><span lang="ar">الاستشارات الإدارية</span></h3>
+            <p><span lang="en">Market research, growth strategy and restructuring plans that drive results.</span><span lang="ar">أبحاث السوق واستراتيجيات النمو وخطط إعادة الهيكلة التي تحقق النتائج.</span></p>
+          </article>
+          <article class="card">
+            <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></div>
+            <h3><span lang="en">Digital Transformation</span><span lang="ar">التحول الرقمي</span></h3>
+            <p><span lang="en">Modernize your operations with cloud, automation and custom software.</span><span lang="ar">طوّر عملياتك باستخدام الحوسبة السحابية والأتمتة والبرمجيات المخصصة.</span></p>
+          </article>
+          <article class="card">
+            <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg></div>
+            <h3><span lang="en">Brand &amp; Marketing</span><span lang="ar">العلامة التجارية والتسويق</span></h3>
+            <p><span lang="en">Identity design, campaigns and content that connect with your audience.</span><span lang="ar">تصميم الهوية والحملات والمحتوى الذي يصل إلى جمهورك.</span></p>
+          </article>
+          <article class="card">
+            <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6z"/><path d="M9 12l2 2 4-4"/></svg></div>
+            <h3><span lang="en">Risk &amp; Compliance</span><span lang="ar">المخاطر والامتثال</span></h3>
+            <p><span lang="en">Protect your business with governance frameworks and audits.</span><span lang="ar">احمِ أعمالك بأطر الحوكمة وعمليات التدقيق.</span></p>
+          </article>
+          <article class="card">
+            <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.5 3.3-5.5 6.5-5.5s5.7 2 6.5 5.5M16 4.5a3.5 3.5 0 010 7M18.5 14.8c1.6.8 2.6 2.6 3 5.2"/></svg></div>
+            <h3><span lang="en">HR &amp; Training</span><span lang="ar">الموارد البشرية والتدريب</span></h3>
+            <p><span lang="en">Recruitment, leadership programs and team development workshops.</span><span lang="ar">التوظيف وبرامج القيادة وورش تطوير فرق العمل.</span></p>
+          </article>
+          <article class="card">
+            <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></div>
+            <h3><span lang="en">Project Management</span><span lang="ar">إدارة المشاريع</span></h3>
+            <p><span lang="en">On-time, on-budget delivery with agile and PMI best practices.</span><span lang="ar">تسليم في الوقت المحدد وضمن الميزانية وفق أفضل ممارسات Agile و PMI.</span></p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PORTFOLIO ============ -->
+    <section id="portfolio" class="section portfolio">
+      <div class="container">
+        <header class="section-head">
+          <p class="section-tag"><span lang="en">Our work</span><span lang="ar">أعمالنا</span></p>
+          <h2><span lang="en">Featured projects</span><span lang="ar">مشاريع مميزة</span></h2>
+          <p><span lang="en">A selection of work we are proud of.</span><span lang="ar">مجموعة من الأعمال التي نفخر بها.</span></p>
+        </header>
+        <div class="portfolio-grid">
+          <article class="project project-1">
+            <div class="project-info">
+              <span class="chip"><span lang="en">Finance</span><span lang="ar">مالية</span></span>
+              <h3><span lang="en">Banking platform redesign</span><span lang="ar">إعادة تصميم منصة مصرفية</span></h3>
+            </div>
+          </article>
+          <article class="project project-2">
+            <div class="project-info">
+              <span class="chip"><span lang="en">Retail</span><span lang="ar">تجزئة</span></span>
+              <h3><span lang="en">Omnichannel e-commerce</span><span lang="ar">تجارة إلكترونية متعددة القنوات</span></h3>
+            </div>
+          </article>
+          <article class="project project-3">
+            <div class="project-info">
+              <span class="chip"><span lang="en">Logistics</span><span lang="ar">لوجستيات</span></span>
+              <h3><span lang="en">Fleet tracking system</span><span lang="ar">نظام تتبع الأسطول</span></h3>
+            </div>
+          </article>
+          <article class="project project-4">
+            <div class="project-info">
+              <span class="chip"><span lang="en">Real estate</span><span lang="ar">عقارات</span></span>
+              <h3><span lang="en">Smart property portal</span><span lang="ar">بوابة عقارية ذكية</span></h3>
+            </div>
+          </article>
+          <article class="project project-5">
+            <div class="project-info">
+              <span class="chip"><span lang="en">Energy</span><span lang="ar">طاقة</span></span>
+              <h3><span lang="en">Sustainability dashboard</span><span lang="ar">لوحة مؤشرات الاستدامة</span></h3>
+            </div>
+          </article>
+          <article class="project project-6">
+            <div class="project-info">
+              <span class="chip"><span lang="en">Education</span><span lang="ar">تعليم</span></span>
+              <h3><span lang="en">E-learning academy</span><span lang="ar">أكاديمية تعليم إلكتروني</span></h3>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CTA ============ -->
+    <section class="cta">
+      <div class="container cta-inner">
+        <h2><span lang="en">Ready to take your business to the next level?</span><span lang="ar">هل أنت مستعد للارتقاء بأعمالك إلى المستوى التالي؟</span></h2>
+        <a href="#contact" class="btn btn-accent"><span lang="en">Let's talk</span><span lang="ar">لنتحدث</span></a>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section id="contact" class="section contact">
+      <div class="container contact-grid">
+        <div>
+          <p class="section-tag"><span lang="en">Contact</span><span lang="ar">تواصل معنا</span></p>
+          <h2><span lang="en">Let's start a conversation</span><span lang="ar">لنبدأ الحديث</span></h2>
+          <p><span lang="en">Tell us about your project and our team will get back to you within one business day.</span><span lang="ar">أخبرنا عن مشروعك وسيتواصل معك فريقنا خلال يوم عمل واحد.</span></p>
+          <ul class="contact-list">
+            <li>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 10-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>
+              <span lang="en">King Fahd Road, Riyadh, Saudi Arabia</span><span lang="ar">طريق الملك فهد، الرياض، المملكة العربية السعودية</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2"/></svg>
+              <a href="tel:+966500000000" dir="ltr">+966 50 000 0000</a>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+              <a href="mailto:info@example.com">info@example.com</a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Replace action="#" with your form endpoint (e.g. Formspree, Netlify Forms, your own backend) -->
+        <form class="contact-form" action="#" method="post">
+          <div class="field">
+            <label for="name"><span lang="en">Full name</span><span lang="ar">الاسم الكامل</span></label>
+            <input id="name" name="name" type="text" autocomplete="name" required>
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="email"><span lang="en">Email</span><span lang="ar">البريد الإلكتروني</span></label>
+              <input id="email" name="email" type="email" autocomplete="email" required>
+            </div>
+            <div class="field">
+              <label for="phone"><span lang="en">Phone</span><span lang="ar">رقم الجوال</span></label>
+              <input id="phone" name="phone" type="tel" autocomplete="tel" dir="ltr">
+            </div>
+          </div>
+          <div class="field">
+            <label for="service"><span lang="en">Service of interest</span><span lang="ar">الخدمة المطلوبة</span></label>
+            <select id="service" name="service">
+              <option>Business Consulting — الاستشارات الإدارية</option>
+              <option>Digital Transformation — التحول الرقمي</option>
+              <option>Brand &amp; Marketing — العلامة التجارية والتسويق</option>
+              <option>Other — أخرى</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="message"><span lang="en">Message</span><span lang="ar">رسالتك</span></label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block"><span lang="en">Send message</span><span lang="ar">إرسال الرسالة</span></button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 <span lang="en">Nova Holdings. All rights reserved.</span><span lang="ar">نوفا القابضة. جميع الحقوق محفوظة.</span></p>
+      <ul class="footer-links">
+        <li><a href="#about"><span lang="en">About</span><span lang="ar">من نحن</span></a></li>
+        <li><a href="#services"><span lang="en">Services</span><span lang="ar">خدماتنا</span></a></li>
+        <li><a href="#contact"><span lang="en">Contact</span><span lang="ar">تواصل معنا</span></a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <!-- Tiny, dependency-free language switcher (optional: the page works in English without it) -->
+  <script>
+    (function () {
+      var root = document.documentElement;
+      var titles = { en: 'Nova Holdings — Corporate Template', ar: 'نوفا القابضة — قالب موقع شركة' };
+      function setLang(lang) {
+        root.lang = lang;
+        root.dir = lang === 'ar' ? 'rtl' : 'ltr';
+        document.title = titles[lang];
+        try { localStorage.setItem('lang', lang); } catch (e) {}
+      }
+      var saved = null;
+      try { saved = localStorage.getItem('lang'); } catch (e) {}
+      if (saved === 'ar' || saved === 'en') setLang(saved);
+      document.querySelectorAll('[data-lang-toggle]').forEach(function (btn) {
+        btn.addEventListener('click', function () { setLang(root.lang === 'ar' ? 'en' : 'ar'); });
+      });
+      // Close the mobile menu after choosing a link
+      document.querySelectorAll('.main-nav a').forEach(function (a) {
+        a.addEventListener('click', function () { document.getElementById('nav-toggle').checked = false; });
+      });
+    })();
+  </script>
+</body>
+</html>
