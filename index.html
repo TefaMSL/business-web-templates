@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Business Web Templates</title>
+  <meta name="description" content="Free, responsive, zero-dependency HTML5 + CSS3 business website templates.">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    body { margin: 0; font-family: "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif; color: #e8eef6; background: radial-gradient(circle at 20% 0%, #1b3a5c, #0b1622 60%); min-height: 100vh; display: flex; flex-direction: column; }
+    main { width: min(100% - 2.5rem, 1000px); margin: auto; padding-block: 4rem; }
+    h1 { font-size: clamp(2rem, 5vw, 3rem); margin: 0 0 .5rem; letter-spacing: -.02em; }
+    .sub { color: #9fb2c8; font-size: 1.1rem; margin: 0 0 3rem; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem; }
+    .tpl { display: block; text-decoration: none; color: inherit; border-radius: 20px; overflow: hidden; background: rgba(255,255,255,.05); border: 1px solid rgba(255,255,255,.1); transition: transform .3s, box-shadow .3s, border-color .3s; }
+    .tpl:hover, .tpl:focus-visible { transform: translateY(-6px); box-shadow: 0 25px 50px rgba(0,0,0,.35); border-color: rgba(255,255,255,.25); outline: none; }
+    .preview { height: 190px; position: relative; }
+    .p-corp { background: radial-gradient(circle at 85% 20%, rgba(245,165,36,.5), transparent 35%), linear-gradient(135deg, #082a4d, #0b3d6e 55%, #135a9c); }
+    .p-clinic { background: radial-gradient(circle at 75% 50%, #34c2b3 0 30%, transparent 31%), linear-gradient(180deg, #f2fbfa, #dff4f1); }
+    .preview::before, .preview::after { content: ""; position: absolute; left: 1.5rem; height: 12px; border-radius: 6px; }
+    .p-corp::before { top: 3.5rem; width: 55%; background: rgba(255,255,255,.85); }
+    .p-corp::after { top: 5rem; width: 35%; background: #f5a524; }
+    .p-clinic::before { top: 3.5rem; width: 50%; background: #13262b; }
+    .p-clinic::after { top: 5rem; width: 30%; background: #0e8f86; }
+    .body { padding: 1.5rem; }
+    .body h2 { margin: 0 0 .4rem; font-size: 1.3rem; }
+    .body p { margin: 0 0 1rem; color: #9fb2c8; }
+    .tags { display: flex; flex-wrap: wrap; gap: .4rem; }
+    .tags span { font-size: .78rem; padding: .2rem .65rem; border-radius: 999px; background: rgba(255,255,255,.08); color: #cbd7e4; }
+    footer { text-align: center; padding: 1.5rem; color: #6f849b; font-size: .9rem; }
+    footer a { color: #9fb2c8; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Business Web Templates</h1>
+    <p class="sub">Responsive website templates built with plain HTML5 + CSS3. No dependencies.</p>
+    <div class="grid">
+      <a class="tpl" href="corporate-site/">
+        <div class="preview p-corp" aria-hidden="true"></div>
+        <div class="body">
+          <h2>Corporate Site</h2>
+          <p>Bilingual Arabic / English company website with hero, services, portfolio and contact sections.</p>
+          <div class="tags"><span>EN / AR</span><span>RTL</span><span>Responsive</span></div>
+        </div>
+      </a>
+      <a class="tpl" href="clinic-site/">
+        <div class="preview p-clinic" aria-hidden="true"></div>
+        <div class="body">
+          <h2>Clinic Site</h2>
+          <p>Healthcare clinic landing page with appointment info, departments and doctors.</p>
+          <div class="tags"><span>No JS</span><span>Booking form</span><span>Responsive</span></div>
+        </div>
+      </a>
+    </div>
+  </main>
+  <footer><a href="https://github.com/TefaMSL/business-web-templates">View on GitHub</a> · MIT License</footer>
+</body>
+</html>
