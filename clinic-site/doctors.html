@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Medical Directory — CarePoint Medical Center</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%230a7b73'/%3E%3Cpath d='M13 8h6v5h5v6h-5v5h-6v-5H8v-6h5z' fill='%23fff'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-mark" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M9 3h6v6h6v6h-6v6H9v-6H3V9h6z"/></svg></span>
+        Care<span>Point</span>
+      </a>
+      <nav class="main-nav" data-main-nav aria-label="Primary">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="departments.html">Departments</a></li>
+          <li><a href="doctors.html" class="active">Doctors</a></li>
+          <li><a href="appointment.html">Appointments</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="header-controls">
+        <button type="button" class="icon-btn" data-theme-toggle aria-label="Toggle dark mode">
+          <svg class="icon-moon" viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1111.2 3a7 7 0 009.8 9.8z"/></svg>
+          <svg class="icon-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+        </button>
+        <a href="appointment.html" class="btn btn-primary btn-sm header-cta">Book Appointment</a>
+        <button type="button" class="nav-burger" data-nav-burger aria-label="Menu" aria-expanded="false"><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <div class="breadcrumb"><a href="index.html">Home</a><span>/</span><span>Doctors</span></div>
+        <h1>Find Your Specialist</h1>
+        <p>Search by doctor name, credential, or filter by medical department.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-bar">
+          <div class="filter-bar">
+            <button type="button" class="filter-btn is-active" data-doc-filter="all">All Specialists</button>
+            <button type="button" class="filter-btn" data-doc-filter="cardiology">Cardiology</button>
+            <button type="button" class="filter-btn" data-doc-filter="pediatrics">Pediatrics</button>
+            <button type="button" class="filter-btn" data-doc-filter="dermatology">Dermatology</button>
+            <button type="button" class="filter-btn" data-doc-filter="orthopedics">Orthopedics</button>
+          </div>
+          <input type="search" class="search-input" data-doc-search placeholder="Search doctor or specialty..." aria-label="Search doctors">
+        </div>
+
+        <div class="grid-4">
+          <article class="doc-card reveal" data-specialty="cardiology">
+            <div class="doc-photo"><img src="assets/images/doctor-1.jpg" alt="Dr. Sarah Ahmed"><span class="doc-status">● Available Today</span></div>
+            <div class="doc-body">
+              <h3>Dr. Sarah Ahmed</h3>
+              <p class="doc-role">Consultant Cardiologist</p>
+              <p class="doc-meta">MD, FESC · English &amp; Arabic · Consultation: $60</p>
+              <p class="doc-rating">★★★★★ <span>4.9 (214)</span></p>
+              <a href="appointment.html" class="btn btn-primary btn-block">Book Visit</a>
+            </div>
+          </article>
+          <article class="doc-card reveal reveal-delay-1" data-specialty="pediatrics">
+            <div class="doc-photo"><img src="assets/images/doctor-2.jpg" alt="Dr. Omar Mansour"><span class="doc-status">● Available Today</span></div>
+            <div class="doc-body">
+              <h3>Dr. Omar Mansour</h3>
+              <p class="doc-role">Senior Pediatrician</p>
+              <p class="doc-meta">MRCPCH · English &amp; Arabic · Consultation: $50</p>
+              <p class="doc-rating">★★★★★ <span>4.9 (189)</span></p>
+              <a href="appointment.html" class="btn btn-primary btn-block">Book Visit</a>
+            </div>
+          </article>
+          <article class="doc-card reveal reveal-delay-2" data-specialty="dermatology">
+            <div class="doc-photo"><img src="assets/images/doctor-3.jpg" alt="Dr. Amira Khaled"><span class="doc-status">● Tomorrow 10:00 AM</span></div>
+            <div class="doc-body">
+              <h3>Dr. Amira Khaled</h3>
+              <p class="doc-role">Consultant Dermatologist</p>
+              <p class="doc-meta">MD Dermatology · English &amp; Arabic · Consultation: $55</p>
+              <p class="doc-rating">★★★★★ <span>5.0 (260)</span></p>
+              <a href="appointment.html" class="btn btn-primary btn-block">Book Visit</a>
+            </div>
+          </article>
+          <article class="doc-card reveal" data-specialty="orthopedics">
+            <div class="doc-photo"><img src="assets/images/doctor-4.jpg" alt="Dr. Youssef El-Sayed"><span class="doc-status">● Available Today</span></div>
+            <div class="doc-body">
+              <h3>Dr. Youssef El-Sayed</h3>
+              <p class="doc-role">Orthopedic Surgeon</p>
+              <p class="doc-meta">FRCS Ortho · English, Arabic, French · Consultation: $65</p>
+              <p class="doc-rating">★★★★★ <span>4.9 (175)</span></p>
+              <a href="appointment.html" class="btn btn-primary btn-block">Book Visit</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <span>&copy; 2026 CarePoint Medical Center.</span>
+        <a href="index.html">← Back to Home</a>
+      </div>
+    </div>
+  </footer>
+  <script src="js/app.js"></script>
+</body>
+</html>

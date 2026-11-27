@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book Appointment — CarePoint Medical Center</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%230a7b73'/%3E%3Cpath d='M13 8h6v5h5v6h-5v5h-6v-5H8v-6h5z' fill='%23fff'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-mark" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M9 3h6v6h6v6h-6v6H9v-6H3V9h6z"/></svg></span>
+        Care<span>Point</span>
+      </a>
+      <nav class="main-nav" data-main-nav aria-label="Primary">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="departments.html">Departments</a></li>
+          <li><a href="doctors.html">Doctors</a></li>
+          <li><a href="appointment.html" class="active">Appointments</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="header-controls">
+        <button type="button" class="icon-btn" data-theme-toggle aria-label="Toggle dark mode">
+          <svg class="icon-moon" viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1111.2 3a7 7 0 009.8 9.8z"/></svg>
+          <svg class="icon-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+        </button>
+        <button type="button" class="nav-burger" data-nav-burger aria-label="Menu" aria-expanded="false"><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <div class="breadcrumb"><a href="index.html">Home</a><span>/</span><span>Book Appointment</span></div>
+        <h1>Online Appointment Portal</h1>
+        <p>Select your specialty, consultant, and preferred time slot to generate an instant visit pass.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container booking-layout">
+        <form class="form-card reveal" data-booking-form>
+          <h3>1. Visit Preferences</h3>
+          <div class="field-row">
+            <div class="field">
+              <label for="ap-dept">Department</label>
+              <select id="ap-dept" required>
+                <option>Cardiology</option>
+                <option>Pediatrics</option>
+                <option>Dermatology</option>
+                <option>Orthopedics</option>
+                <option>Dental Studio</option>
+                <option>Neurology</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="ap-doc">Specialist</label>
+              <select id="ap-doc" required>
+                <option>Dr. Sarah Ahmed</option>
+                <option>Dr. Omar Mansour</option>
+                <option>Dr. Amira Khaled</option>
+                <option>Dr. Youssef El-Sayed</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="ap-date">Preferred Date</label>
+            <input id="ap-date" type="date" required>
+          </div>
+
+          <div class="field">
+            <label>Choose a Time Slot</label>
+            <div class="slot-grid">
+              <button type="button" class="slot-btn" data-slot="09:00 AM">09:00 AM</button>
+              <button type="button" class="slot-btn is-selected" data-slot="10:30 AM">10:30 AM</button>
+              <button type="button" class="slot-btn" data-slot="12:00 PM">12:00 PM</button>
+              <button type="button" class="slot-btn" data-slot="02:30 PM">02:30 PM</button>
+              <button type="button" class="slot-btn" data-slot="04:00 PM">04:00 PM</button>
+              <button type="button" class="slot-btn" data-slot="06:30 PM">06:30 PM</button>
+            </div>
+          </div>
+
+          <h3 style="margin-top:.6rem;">2. Patient Details</h3>
+          <div class="field-row">
+            <div class="field">
+              <label for="ap-name">Full Name</label>
+              <input id="ap-name" type="text" placeholder="Your full name" required>
+            </div>
+            <div class="field">
+              <label for="ap-phone">Mobile Number</label>
+              <input id="ap-phone" type="tel" placeholder="+20 1xx xxx xxxx" required>
+            </div>
+          </div>
+          <div class="field">
+            <label for="ap-notes">Symptoms / Insurance Provider (optional)</label>
+            <textarea id="ap-notes" rows="3" placeholder="e.g., Bupa Global member — routine cardiac screening"></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-block">Confirm Appointment &amp; Generate Pass</button>
+        </form>
+
+        <aside class="ticket-card reveal reveal-delay-1">
+          <span class="ticket-ref" data-t-ref>DRAFT PASS</span>
+          <h3>Live Visit Summary</h3>
+          <p style="font-size:.9rem;margin-bottom:.5rem;">Updates automatically as you fill in your booking details.</p>
+          <ul class="ticket-list">
+            <li><span>Department</span><strong data-t-dept>Cardiology</strong></li>
+            <li><span>Specialist</span><strong data-t-doc>Dr. Sarah Ahmed</strong></li>
+            <li><span>Date</span><strong data-t-date>Next available</strong></li>
+            <li><span>Time Slot</span><strong data-t-time>10:30 AM</strong></li>
+            <li><span>Patient</span><strong data-t-name>Guest Patient</strong></li>
+            <li><span>Location</span><strong>Garden City, Cairo</strong></li>
+          </ul>
+          <div class="ticket-confirm">
+            ✓ Confirmed! Your appointment pass has been generated (demo mode). Present your reference code at reception.
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <span>&copy; 2026 CarePoint Medical Center.</span>
+        <a href="index.html">← Back to Home</a>
+      </div>
+    </div>
+  </footer>
+  <script src="js/app.js"></script>
+</body>
+</html>
