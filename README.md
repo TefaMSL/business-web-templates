@@ -1,73 +1,56 @@
 # Business Web Templates
 
-Two free website templates for businesses. They're responsive and built with plain **HTML5 + CSS3**. No frameworks, no build step, no external fonts or CDNs.
+Two production-grade, **100% zero-dependency** multi-page website templates built with pure **HTML5, CSS3, and vanilla JavaScript** — complete with bespoke local editorial photography, dark/light mode, interactive filters, modals, and zero external CDNs or frameworks.
 
-**Live demo:** https://tefamsl.github.io/business-web-templates/
+**Live Demo:** https://tefamsl.github.io/business-web-templates/
 
-| Template | Description | Demo |
-|---|---|---|
-| [`corporate-site`](./corporate-site) | Corporate company website in **Arabic and English**, with a hero, about, services, portfolio and contact sections. | [View](https://tefamsl.github.io/business-web-templates/corporate-site/) |
-| [`clinic-site`](./clinic-site) | Healthcare clinic landing page with appointment info, a booking form, departments, doctors and contact sections. | [View](https://tefamsl.github.io/business-web-templates/clinic-site/) |
+| Template | Pages | Highlights | Live Demo |
+|---|---|---|---|
+| [`corporate-site`](./corporate-site) | `index`, `about`, `services`, `contact` | Bilingual **Arabic / English** with automatic RTL mirroring, Dark/Light mode, animated KPI counters, interactive portfolio filter, case study & consultation modals, FAQ accordion, WhatsApp CTA, and engagement tiers. | [Open Corporate Demo](https://tefamsl.github.io/business-web-templates/corporate-site/) |
+| [`clinic-site`](./clinic-site) | `index`, `departments`, `doctors`, `appointment` | Modern private healthcare center with live doctor search & specialty filters, dedicated **Appointment Booking Portal** (time-slot picker + live visit confirmation pass), quick-book modal, insurance partners, FAQ, and Dark/Light mode. | [Open Clinic Demo](https://tefamsl.github.io/business-web-templates/clinic-site/) |
 
-## Features
+## Key Highlights
 
-- **Zero dependencies.** Each template is one `index.html` plus one `style.css`.
-- **Responsive and mobile-first.** Fluid type with `clamp()`, CSS Grid and Flexbox.
-- **CSS-only mobile menu.** It uses the checkbox technique, so no JavaScript is needed.
-- **Accessible.** Semantic landmarks, a skip link, visible focus styles, labelled form fields and `prefers-reduced-motion` support.
-- **No images needed.** Graphics are made with CSS gradients and inline SVG icons, so pages load fast and are easy to rebrand.
-- **Easy theming.** Colors, radius, shadows and fonts are CSS custom properties in `:root`.
+- **100% Zero External Dependencies:** No CSS frameworks, no npm build step, no external CDNs, no Google Fonts requests — all 11 bespoke editorial photographs live locally inside `assets/images/`.
+- **Multi-Page Architecture:** Each template ships with 4 cohesive pages sharing a modular design system (`css/style.css`) and vanilla JS engine (`js/app.js`).
+- **Dark & Light Mode:** Both templates include a persisted dark/light theme switcher (`localStorage` + `prefers-color-scheme`).
+- **Full Bilingual RTL/LTR (`corporate-site`):** Switch seamlessly between English and Arabic on every page with CSS logical properties (`inset-inline`, `margin-inline`, etc.) and persisted preference.
+- **Interactive UX:** Scroll-reveal animations, animated KPI counters, portfolio category filters, case-study lightbox modal, live doctor directory search, interactive appointment time-slot picker, FAQ accordions, and floating WhatsApp + Back-to-Top actions.
 
-### Corporate site: bilingual (EN / AR)
-- One page holds both languages, using `<span lang="en">` and `<span lang="ar">` pairs.
-- CSS shows the right language based on `<html lang>`. The layout mirrors for RTL automatically through CSS logical properties (`margin-inline`, `inset-inline-start`, …).
-- A small inline script (about 20 lines, optional) toggles `lang`/`dir` and saves the choice in `localStorage`. Without JavaScript the page shows in English.
+## Project Structure
 
-### Clinic site
-- **No JavaScript at all.** It's pure HTML and CSS.
-- Opening hours, emergency contact, a 3-step booking guide and an appointment request form.
-
-## Project structure
-
-```
+```text
 business-web-templates/
-├── index.html            # Demo gallery (GitHub Pages landing page)
+├── index.html                        # Showcase gallery (GitHub Pages landing)
 ├── corporate-site/
-│   ├── index.html
-│   └── css/style.css
+│   ├── index.html                    # Home (Hero, Partners, Services, Process, Portfolio, FAQ)
+│   ├── about.html                    # Story, Mission/Vision/Values, Milestones Timeline
+│   ├── services.html                 # Capabilities & Engagement Models
+│   ├── contact.html                  # Regional Offices, Stylized Map & Inquiry Form
+│   ├── css/style.css                 # Design system + Dark Mode + RTL
+│   ├── js/app.js                     # Bilingual, Theme, Filters, Modals, Counters, FAQ
+│   └── assets/images/                # 5 local corporate editorial photographs
 ├── clinic-site/
-│   ├── index.html
-│   └── css/style.css
+│   ├── index.html                    # Home (Hero, Hours, Insurance, Departments, Doctors, FAQ)
+│   ├── departments.html              # Medical Centers of Excellence
+│   ├── doctors.html                  # Searchable & Filterable Medical Directory
+│   ├── appointment.html              # Interactive Booking Portal + Live Visit Pass
+│   ├── css/style.css                 # Clinical design system + Dark Mode
+│   ├── js/app.js                     # Theme, Directory Filter/Search, Slot Picker, Modal
+│   └── assets/images/                # 6 local clinic & doctor portraits
 ├── LICENSE
 └── README.md
 ```
 
-## Getting started
+## Getting Started
 
 ```bash
 git clone https://github.com/TefaMSL/business-web-templates.git
 cd business-web-templates
 ```
 
-Open `corporate-site/index.html` or `clinic-site/index.html` in your browser. You don't need a server or a build step.
-
-## Customization
-
-1. **Branding.** Edit the CSS variables at the top of each `style.css`:
-   ```css
-   :root {
-     --primary: #0b3d6e;
-     --accent:  #f5a524;
-   }
-   ```
-2. **Content.** Change the text in `index.html`. In the corporate template, edit both the `lang="en"` and `lang="ar"` spans.
-3. **Forms.** The forms use `action="#"` as a placeholder. Point them to your own endpoint, such as [Formspree](https://formspree.io), [Netlify Forms](https://docs.netlify.com/forms/setup/) or your own backend.
-4. **Images.** Replace the CSS gradient placeholders (portfolio cards, doctor avatars) with real `<img>` tags.
-
-## Browser support
-
-Works in all current versions of Chrome, Edge, Firefox and Safari.
+Open `index.html`, `corporate-site/index.html`, or `clinic-site/index.html` directly in any modern browser — no server or build step required.
 
 ## License
 
-[MIT](./LICENSE). Free for personal and commercial use.
+[MIT](./LICENSE) — Free for personal and commercial projects.
